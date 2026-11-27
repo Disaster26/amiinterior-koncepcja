@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Projektowanie wnętrz Poznań | AMI INTERIOR Renata Olejniczak</title>
+<meta name="description" content="Projektowanie wnętrz domów i mieszkań w Poznaniu i okolicach. Projekt koncepcyjny, kompleksowy i z nadzorem autorskim. AMI INTERIOR, Renata Olejniczak, tel. 601 710 444.">
+<meta name="theme-color" content="#161618">
+<link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-m-800.webp" media="(max-width: 699px)" imagesrcset="img/hero-m-800.webp 800w, img/hero-m-1215.webp 1215w" imagesizes="100vw">
+<link rel="preload" as="image" href="img/hero-1920.webp" media="(min-width: 700px)" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" imagesizes="100vw">
+<style>
+@font-face{font-family:Jost;src:url(fonts/jost-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Jost;src:url(fonts/jost-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Cormorant;src:url(fonts/cormorant-garamond-latin-400-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:Cormorant;src:url(fonts/cormorant-garamond-latin-ext-400-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF}
+:root{
+  --ink:#161618; --czern:#030303; --szary:#6B6C6E; --rama:#ADABAC; --logo:#E2E3E5;
+  --mgla:#EEEFF1; --ciemna:#141516; --bialy:#FFFFFF;
+  --w:1240px; --pad:clamp(20px,4vw,48px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bialy);color:var(--ink);font:400 17px/1.65 Jost,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-weight:400;line-height:1.12;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
+.nazwa{font-family:Cormorant,Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0}
+.btn{font-family:inherit;display:inline-flex;align-items:center;gap:14px;background:var(--czern);color:#fff;text-decoration:none;font-size:16px;font-weight:500;padding:17px 26px;border:1px solid var(--czern);transition:background .2s,color .2s}
+.btn:hover{background:#fff;color:var(--czern)}
+.btn .kreska{width:28px;height:1px;background:currentColor;transition:width .25s}
+.btn:hover .kreska{width:40px}
+.btn.jasny{background:#fff;color:var(--czern);border-color:#fff}
+.btn.jasny:hover{background:transparent;color:#fff}
+
+/* logo: nazwa w ramce, jak oryginał */
+.logo{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;background:var(--logo);border:2px solid var(--rama);outline:4px solid var(--logo);width:66px;height:60px;margin:4px;text-decoration:none;color:var(--czern);flex:none}
+.logo b{font-weight:400;font-size:25px;line-height:1;letter-spacing:.12em;margin-right:-.12em}
+.logo i{font-style:normal;font-size:8.6px;letter-spacing:.24em;margin-right:-.24em;color:var(--szary);margin-top:4px}
+
+/* nagłówek */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:104px;padding-top:12px !important;transition:height .3s,padding .3s;max-width:none;padding:0 calc(var(--pad) + 14px)}
+.top nav{display:flex;gap:30px;align-items:center}
+.top nav a{text-decoration:none;color:#fff;font-size:15px;position:relative;padding:6px 0}
+.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.top nav a:hover::after{transform:scaleX(1)}
+.top .tel{border:1px solid rgba(255,255,255,.7);padding:9px 16px !important}
+.top .tel::after{display:none}
+.top.stala{background:#fff;box-shadow:0 1px 0 #dcdde0}
+.top.stala .wrap{height:84px;padding-top:0 !important}
+.top.stala nav a{color:var(--ink)}
+.top.stala .tel{border-color:var(--ink)}
+.menu-btn{display:none;background:none;border:0;width:48px;height:48px;padding:12px;cursor:pointer;color:#fff}
+.top.stala .menu-btn{color:var(--ink)}
+.menu-btn span{display:block;height:1.5px;background:currentColor;margin:6px 0;transition:transform .25s,opacity .2s}
+
+/* pierwszy ekran */
+.hero{position:relative;min-height:100vh;min-height:100svh;min-height:calc(var(--vh,1svh)*100);display:flex;align-items:flex-end;color:#fff;background:#3a3836;overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero picture img{object-position:50% 60%}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,12,13,.48) 0,rgba(12,12,13,0) 26%,rgba(12,12,13,0) 40%,rgba(12,12,13,.72) 100%);z-index:1}
+.hero::after{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.55);z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;width:100%;max-width:none;padding:120px calc(var(--pad) + 14px) clamp(44px,7vh,88px);display:grid;grid-template-columns:minmax(0,820px) 1fr;align-items:end;gap:32px}
+.hero h1{font-size:clamp(38px,4.6vw,76px);font-weight:400;line-height:1.06;letter-spacing:-.015em}
+.hero h1 .fraza{display:block;font-size:clamp(15px,1.25vw,19px);letter-spacing:.02em;font-weight:500;margin-bottom:18px;opacity:.92}
+.hero p{font-size:clamp(16px,1.25vw,19px);max-width:560px;margin:22px 0 32px;opacity:.92}
+.etykieta{justify-self:end;display:inline-block;border:1px solid rgba(255,255,255,.6);padding:12px 18px;font-size:14px;line-height:1.4;text-align:left;background:rgba(12,12,13,.25);backdrop-filter:blur(2px)}
+.etykieta .nazwa{font-size:24px;display:block;line-height:1.1}
+
+/* sekcje */
+section{position:relative}
+.sek{padding:clamp(72px,10vw,140px) 0}
+.tytul{font-size:clamp(32px,3.6vw,54px);margin-bottom:22px}
+.lead{font-size:clamp(17px,1.35vw,20px);color:#3b3c3f;max-width:640px}
+
+/* o mnie */
+.omnie{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,7vw,110px);align-items:center}
+.portret{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:1;display:grid;place-items:center;background:var(--mgla);border:1px solid var(--rama);outline:12px solid var(--mgla)}
+.portret img{width:62%;border-radius:50%}
+.portret figcaption{position:absolute;left:50%;bottom:-17px;transform:translateX(-50%);background:#fff;border:1px solid var(--rama);padding:6px 16px;font-size:14px;white-space:nowrap}
+.omnie blockquote{margin:28px 0 0;padding:0 0 0 24px;border-left:1px solid var(--rama);font-family:Cormorant,Georgia,serif;font-style:italic;font-size:clamp(22px,1.9vw,28px);line-height:1.3;color:var(--ink)}
+.obszar{margin-top:30px;font-size:15px;color:var(--szary);line-height:1.7}
+.obszar b{color:var(--ink);font-weight:500}
+
+/* realizacje - rozkładówki */
+.realizacje{background:var(--mgla)}
+.realizacje .naglowek{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,80px)}
+.rozk{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:0;align-items:stretch;margin-bottom:clamp(48px,7vw,110px);max-width:1680px;margin-left:auto;margin-right:auto}
+.rozk.odwr{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
+.rozk.odwr .foto{order:2}
+.foto{position:relative;margin:0;overflow:hidden;background:#d9dadc}
+.foto img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}
+.foto::after{content:"";position:absolute;inset:clamp(10px,1.4vw,22px);border:1px solid rgba(255,255,255,.7);pointer-events:none}
+.opis{background:#fff;padding:clamp(28px,4vw,64px);display:flex;flex-direction:column;justify-content:center}
+.opis .nr{font-size:14px;color:var(--szary);margin-bottom:14px}
+.opis h3{font-size:clamp(44px,4.4vw,72px);line-height:1}
+.opis .typ{font-size:15px;color:var(--szary);margin:10px 0 20px;padding-bottom:20px;border-bottom:1px solid #dcdde0}
+.opis p{font-size:16px;color:#3b3c3f;margin:0}
+
+/* tasma wszystkich projektow */
+.tasma-nag{display:flex;justify-content:space-between;align-items:end;gap:20px}
+.tasma-nag h3{font-size:clamp(26px,2.4vw,36px)}
+.strzalki{display:flex;gap:10px}
+.strzalki button{width:52px;height:52px;border:1px solid var(--ink);background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--ink);transition:background .2s,color .2s}
+.strzalki button:hover{background:var(--ink);color:#fff}
+.strzalki svg{width:22px;height:12px}
+.tasma{display:flex;gap:clamp(14px,1.6vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:max(var(--pad),calc((100vw - var(--w))/2 + var(--pad)));scrollbar-width:none;padding:0 var(--pad) 8px max(var(--pad),calc((100vw - var(--w))/2 + var(--pad)));margin:0;cursor:grab;overscroll-behavior-x:contain}
+.tasma::-webkit-scrollbar{display:none}
+.tasma.ciagnie{cursor:grabbing;scroll-snap-type:none}
+.tasma.ciagnie *{pointer-events:none}
+.karta{flex:0 0 clamp(270px,31vw,460px);scroll-snap-align:start;margin:0;user-select:none}
+.karta .foto img{aspect-ratio:4/3}
+.karta .foto::after{inset:10px}
+.karta figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 2px 0}
+.karta .nazwa{font-size:30px;line-height:1}
+.karta small{font-size:14px;color:var(--szary);text-align:right}
+.tasma-nag{max-width:var(--w);margin:0 auto 28px;padding:0 var(--pad)}
+
+/* pas zdjecia */
+.pas{position:relative;height:clamp(380px,62vw,860px);overflow:hidden;color:#fff;display:flex;align-items:flex-end}
+.pas img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pas::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,12,13,.62),rgba(12,12,13,0) 55%);z-index:1}
+.pas::after{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.55);z-index:2}
+.pas .wrap{position:relative;z-index:3;padding-bottom:clamp(36px,6vw,80px);width:100%}
+.pas p{font-family:Cormorant,Georgia,serif;font-style:italic;font-size:clamp(26px,3vw,46px);line-height:1.2;max-width:860px;margin:0}
+.pas small{display:block;font-size:14px;margin-top:14px;opacity:.85}
+
+/* oferta */
+.oferta-siatka{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,24px);margin-top:clamp(36px,5vw,64px)}
+.wariant{border:1px solid var(--rama);padding:clamp(26px,2.6vw,40px);display:flex;flex-direction:column;background:#fff;position:relative}
+.wariant .nr{font-size:clamp(48px,4.4vw,68px);line-height:1;font-weight:300;color:var(--czern)}
+.wariant h3{font-size:clamp(24px,2vw,30px);margin:20px 0 6px}
+.wariant .dla{font-size:15px;color:var(--szary);margin-bottom:18px}
+.wariant ul{list-style:none;margin:0;padding:18px 0 0;border-top:1px solid #dcdde0;font-size:16px;color:#3b3c3f}
+.wariant li{padding:7px 0 7px 22px;position:relative}
+.wariant li::before{content:"";position:absolute;left:0;top:15px;width:10px;height:10px;border:1px solid var(--szary)}
+.wariant li.plus{color:var(--szary)}
+.wariant li.plus::before{background:var(--logo)}
+.wariant.wyr{background:var(--czern);color:#fff;border-color:var(--czern)}
+.wariant.wyr .nr{color:#fff}
+.wariant.wyr .dla,.wariant.wyr li.plus{color:#a9aaad}
+.wariant.wyr ul{color:#e6e7e9;border-color:#333}
+.wariant.wyr li::before{border-color:#a9aaad}
+.wariant.wyr li.plus::before{background:#333}
+.wykonczenia{margin-top:clamp(14px,1.6vw,24px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:30px;align-items:center;border:1px solid var(--rama);padding:clamp(26px,2.6vw,40px);background:var(--mgla)}
+.wykonczenia h3{font-size:clamp(24px,2vw,30px)}
+.wykonczenia p{margin:0;color:#3b3c3f}
+
+/* proces */
+.proces{background:var(--ciemna);color:#fff}
+.proces .lead{color:#b9babd}
+.kroki{list-style:none;margin:clamp(40px,5vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:k;border-top:1px solid #3a3b3e}
+.kroki li{padding:30px 26px 10px 0;position:relative;counter-increment:k}
+.kroki li::before{content:counter(k,decimal-leading-zero);display:inline-grid;place-items:center;width:52px;height:52px;border:1px solid #6b6c6e;font-size:17px;margin:-57px 0 26px;background:var(--ciemna)}
+.kroki h3{font-size:22px;margin-bottom:10px}
+.kroki p{font-size:15.5px;color:#b9babd;margin:0}
+.proces-foto{margin-top:clamp(56px,7vw,100px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.2vw,18px)}
+.proces-foto .foto::after{border-color:rgba(255,255,255,.55)}
+.proces-foto figure{margin:0}
+.proces-foto .foto img{aspect-ratio:3/2}
+.proces-foto figcaption{font-size:14px;color:#9d9ea1;margin-top:10px}
+
+/* opinie */
+.opinie-siatka{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,24px);margin-top:clamp(36px,5vw,64px)}
+.opinia{margin:0;border:1px solid var(--rama);padding:clamp(26px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.opinia p{font-family:Cormorant,Georgia,serif;font-style:italic;font-size:clamp(23px,1.9vw,29px);line-height:1.3;margin:0}
+.opinia footer{font-size:15px;color:var(--szary);display:flex;align-items:center;gap:12px}
+.opinia footer::before{content:"";width:28px;height:1px;background:var(--rama)}
+
+/* kontakt */
+.kontakt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--mgla)}
+.kontakt .foto{min-height:100%}
+.kontakt .foto img{aspect-ratio:auto;height:100%;min-height:520px}
+.kontakt-in{padding:clamp(56px,7vw,110px) var(--pad);max-width:680px}
+.dane{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;margin:26px 0 34px;font-size:17px}
+.dane dt{color:var(--szary)}
+.dane dd{margin:0}
+.dane a{text-decoration:none;border-bottom:1px solid var(--rama)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--szary)}
+form .cala{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--rama);padding:13px 14px;border-radius:0;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-offset:-1px}
+textarea{min-height:120px;resize:vertical}
+.zgoda{flex-direction:row !important;align-items:flex-start;gap:10px !important;font-size:13.5px !important;line-height:1.5}
+.zgoda input{width:18px;height:18px;margin-top:2px;flex:none}
+form .btn{justify-self:start;cursor:pointer}
+.info{grid-column:1/-1;font-size:14px;color:var(--ink);margin:0;min-height:1em}
+
+/* stopka */
+.stopka{background:#fff;border-top:1px solid #dcdde0;padding:44px 0 34px;font-size:15px;color:var(--szary)}
+.stopka .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center}
+.stopka .linki{display:flex;flex-wrap:wrap;gap:8px 26px}
+.stopka .linki a{text-decoration:none;color:var(--ink)}
+.stopka .dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:24px;border-top:1px solid #eceef0;font-size:14px}
+
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+
+/* telefon / tablet */
+@media (max-width:1100px){
+  .top nav a:not(.tel){display:none}
+  .kroki{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px;border-top:0}
+  .kroki li{border-top:1px solid #3a3b3e}
+}
+@media (max-width:899px){
+  .omnie,.kontakt{grid-template-columns:1fr}
+  .rozk,.rozk.odwr{grid-template-columns:1fr}
+  .rozk.odwr .foto{order:0}
+  .oferta-siatka{grid-template-columns:1fr}
+  .wykonczenia{grid-template-columns:1fr;gap:12px}
+  .opinie-siatka{grid-template-columns:1fr}
+  .kontakt .foto img{min-height:0;aspect-ratio:4/3}
+  .hero-in{grid-template-columns:1fr}
+  .etykieta{display:none}
+  .proces-foto{grid-template-columns:1fr 1fr}
+  .proces-foto figure:last-child{display:none}
+}
+@media (max-width:699px){
+  body{font-size:16px}
+  .top .wrap{height:86px;padding:0 24px}
+  .top.stala .wrap{height:70px}
+  .top nav{display:none}
+  .menu-btn{display:block;margin-right:-10px}
+  .logo{width:54px;height:49px;outline-width:3px}
+  .logo b{font-size:20px}
+  .logo i{font-size:7px;margin-top:3px}
+  .hero::after{inset:10px}
+  .hero-in{padding:96px 26px 34px}
+  .hero h1{font-size:clamp(31px,8.6vw,40px)}
+  .hero h1 .fraza{font-size:14.5px;margin-bottom:12px}
+  .hero p{font-size:16px;margin:16px 0 24px;line-height:1.55}
+  .btn{padding:15px 22px}
+  .kroki{grid-template-columns:1fr;row-gap:0}
+  .kroki li{padding:26px 0 26px 76px;border-top:1px solid #3a3b3e}
+  .kroki li::before{position:absolute;left:0;top:24px;margin:0}
+  .proces-foto{grid-template-columns:1fr}
+  .proces-foto figure:nth-child(2){display:none}
+  .karta{flex-basis:82vw}
+  .portret{width:min(100%,280px)}
+  .strzalki{display:none}
+  form{grid-template-columns:1fr}
+  .stopka .wrap{grid-template-columns:1fr 1fr;gap:22px}
+  .stopka .linki{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+  .pas::after{inset:10px}
+}
+@media (max-width:699px) and (max-height:700px){
+  .hero-in{padding-top:84px;padding-bottom:26px}
+  .hero h1{font-size:29px}
+  .hero p{margin:12px 0 24px;font-size:15.5px}
+}
+/* menu mobilne */
+.panel{position:fixed;inset:0;z-index:60;background:#fff;display:flex;flex-direction:column;padding:22px 22px 32px;transform:translateY(-100%);transition:transform .35s cubic-bezier(.3,.7,.3,1);visibility:hidden}
+.panel.otwarte{transform:none;visibility:visible}
+.panel .gora{display:flex;justify-content:space-between;align-items:center;height:50px}
+.panel .zamknij{background:none;border:0;width:48px;height:48px;cursor:pointer;position:relative;margin-right:-10px}
+.panel .zamknij::before,.panel .zamknij::after{content:"";position:absolute;left:13px;right:13px;top:50%;height:1.5px;background:var(--ink);transform:rotate(45deg)}
+.panel .zamknij::after{transform:rotate(-45deg)}
+.panel nav{display:flex;flex-direction:column;margin-top:36px;border-top:1px solid #dcdde0}
+.panel nav a{text-decoration:none;font-size:26px;padding:14px 0;border-bottom:1px solid #dcdde0}
+.panel .btn{margin-top:auto;justify-content:center}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#start" aria-label="AMI INTERIOR - strona główna"><b>AMI</b><i>INTERIOR</i></a>
+    <nav aria-label="Menu główne">
+      <a href="#o-mnie">O mnie</a>
+      <a href="#realizacje">Realizacje</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#proces">Współpraca</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="tel" href="tel:+48601710444">601 710 444</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="panel" id="panel" aria-hidden="true">
+  <div class="gora">
+    <a class="logo" href="#start" aria-label="AMI INTERIOR"><b>AMI</b><i>INTERIOR</i></a>
+    <button class="zamknij" type="button" aria-label="Zamknij menu"></button>
+  </div>
+  <nav aria-label="Menu mobilne">
+    <a href="#o-mnie">O mnie</a>
+    <a href="#realizacje">Realizacje</a>
+    <a href="#oferta">Oferta</a>
+    <a href="#proces">Współpraca</a>
+    <a href="#opinie">Opinie</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="btn" href="tel:+48601710444">Zadzwoń: 601 710 444</a>
+</div>
+
+<main id="start">
+<section class="hero" aria-label="AMI INTERIOR projektowanie wnętrz">
+  <picture>
+    <source media="(max-width: 699px)" srcset="img/hero-m-800.webp 800w, img/hero-m-1215.webp 1215w" sizes="100vw" width="1215" height="2160">
+    <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w" sizes="100vw" width="2560" height="1440" alt="Projekt Klif: salon z kominkiem, drewnianą więźbą i dużymi oknami w domu wolnostojącym" fetchpriority="high">
+  </picture>
+  <div class="hero-in">
+    <div>
+      <h1><span class="fraza">Projektowanie wnętrz w Poznaniu i okolicach</span>Przestrzenie, które budzą najpiękniejsze emocje</h1>
+      <p>Projektuję wnętrza domów i mieszkań od ponad 15 lat. Od układu i wizualizacji, przez dokumentację, po nadzór nad wykończeniem.</p>
+      <a class="btn jasny" href="#kontakt">Porozmawiajmy o marzeniach <span class="kreska"></span></a>
+    </div>
+    <div class="etykieta"><span class="nazwa">Klif</span>dom wolnostojący, salon z kuchnią</div>
+  </div>
+</section>
+
+<section class="sek" id="o-mnie">
+  <div class="wrap omnie">
+    <figure class="portret">
+      <img src="img/renata.webp" width="483" height="483" alt="Renata Olejniczak, projektantka wnętrz AMI INTERIOR" loading="lazy">
+      <figcaption>Renata Olejniczak</figcaption>
+    </figure>
+    <div>
+      <h2 class="tytul">Każdy projekt to dla mnie nowa przygoda</h2>
+      <p class="lead">Projektuję wnętrza ponad 15 lat. Po drodze spotykam wspaniałych ludzi: pasjonatów sztuki i architektury, miłośników designu, wyjątkowych materiałów i wykończeń. Dla nich tworzę przestrzenie piękne, przemyślane i przyjazne, które dają poczucie komfortu i harmonii.</p>
+      <p class="lead">Najlepszą inspiracją są dla mnie potrzeby, oczekiwania i marzenia klientów. W każdym projekcie łączę wyobrażenia z możliwościami, żeby wnętrze, które powstanie, cieszyło na co dzień.</p>
+      <blockquote>Potrzeby, oczekiwania i marzenia klientów to najlepsze inspiracje w procesie twórczym.</blockquote>
+      <p class="obszar"><b>Gdzie pracuję:</b> Poznań i okolice: Borówiec, Kamionki, Kórnik, Swarzędz, Gruszczyn, Luboń, Przeźmierowo, Chyby, Baranowo, Tarnowo Podgórne. Projektowałam też wnętrza w Warszawie, Kołobrzegu, Międzyzdrojach i Świnoujściu.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sek realizacje" id="realizacje">
+  <div class="wrap naglowek">
+    <div>
+      <h2 class="tytul">Realizacje</h2>
+      <p class="lead" style="margin:0">Dwanaście projektów, dwanaście nazw. Każda mówi, jaki charakter miało mieć wnętrze.</p>
+    </div>
+  </div>
+
+  <article class="rozk">
+    <figure class="foto">
+      <img src="img/f-kaszmir-1600.webp" srcset="img/f-kaszmir-1000.webp 1000w, img/f-kaszmir-1600.webp 1600w, img/f-kaszmir-2400.webp 2400w" sizes="(max-width: 899px) 100vw, 67vw" width="2400" height="1350" alt="Projekt Kaszmir: kuchnia z marmurowym blatem, złotą baterią i czarną zabudową" loading="lazy">
+    </figure>
+    <div class="opis">
+      <span class="nr">01 / 12</span>
+      <h3 class="nazwa">Kaszmir</h3>
+      <div class="typ">Dom w zabudowie bliźniaczej</div>
+      <p>Dom, który ma być miejscem pracy i wypoczynku. Najpierw przestawiłam kilka ścian i nadałam funkcję każdej przestrzeni. Potem szukałam kolorów i tekstur wśród beży, złamanych bieli, zieleni bliskich naturze i kaszmiru. Złote dodatki są tu biżuterią: błyszczą subtelnie i dodają elegancji.</p>
+    </div>
+  </article>
+
+  <article class="rozk odwr">
+    <figure class="foto">
+      <img src="img/f-diament-1600.webp" srcset="img/f-diament-1000.webp 1000w, img/f-diament-1600.webp 1600w, img/f-diament-2400.webp 2400w" sizes="(max-width: 899px) 100vw, 67vw" width="2400" height="1350" alt="Projekt Diament: sypialnia z tapicerowanym wezgłowiem, drewnianymi żaluzjami i czarnymi akcentami" loading="lazy">
+    </figure>
+    <div class="opis">
+      <span class="nr">02 / 12</span>
+      <h3 class="nazwa">Diament</h3>
+      <div class="typ">Apartament w centrum miasta</div>
+      <p>Niewielka przestrzeń dla wyjątkowej osoby. Wyzwaniem było to, żeby wszystko miało swoje miejsce, nie przeszkadzało w codziennym życiu i pozwalało cieszyć się widokiem na park. Motywem przewodnim jest czerń, ocieplona drewnem na podłodze, drewnianymi żaluzjami, strukturalnymi tapetami i tkaninami.</p>
+    </div>
+  </article>
+
+  <article class="rozk">
+    <figure class="foto">
+      <img src="img/f-marzenie-1600.webp" srcset="img/f-marzenie-1000.webp 1000w, img/f-marzenie-1600.webp 1600w, img/f-marzenie-2400.webp 2400w" sizes="(max-width: 899px) 100vw, 67vw" width="2400" height="1350" alt="Projekt Marzenie: jadalnia z dużymi oknami, lamelami z drewna i widokiem na zieleń" loading="lazy">
+    </figure>
+    <div class="opis">
+      <span class="nr">03 / 12</span>
+      <h3 class="nazwa">Marzenie</h3>
+      <div class="typ">Dom wolnostojący dla rodziny</div>
+      <p>Łączenie stylów z myślą o marzeniach inwestorów. Kompromisy i praktyczne rozwiązania pozwoliły stworzyć przestrzeń piękną i przyjazną dla wszystkich członków rodziny.</p>
+    </div>
+  </article>
+
+    <div class="tasma-nag">
+      <h3>Wszystkie projekty</h3>
+      <div class="strzalki">
+        <button type="button" data-kier="-1" aria-label="Poprzednie projekty"><svg viewBox="0 0 22 12" fill="none" stroke="currentColor"><path d="M22 6H1M6 1L1 6l5 5"/></svg></button>
+        <button type="button" data-kier="1" aria-label="Następne projekty"><svg viewBox="0 0 22 12" fill="none" stroke="currentColor"><path d="M0 6h21M16 1l5 5-5 5"/></svg></button>
+      </div>
+    </div>
+    <div class="tasma" tabindex="0" aria-label="Wszystkie projekty, przesuń w bok">
+      <figure class="karta"><div class="foto"><img src="img/p-klif-720.webp" srcset="img/p-klif-720.webp 720w, img/p-klif-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Klif: salon z kuchnią pod drewnianą więźbą" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Klif</span><small>dom wolnostojący</small></figcaption></figure>
+      <figure class="karta"><div class="foto"><img src="img/p-diament-720.webp" srcset="img/p-diament-720.webp 720w, img/p-diament-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Diament: jadalnia z czarną zabudową i drewnianymi żaluzjami" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Diament</span><small>apartament w centrum</small></figcaption></figure>
+      <figure class="karta"><div class="foto"><img src="img/p-kaszmir-720.webp" srcset="img/p-kaszmir-720.webp 720w, img/p-kaszmir-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Kaszmir: salon z kominkiem i marmurową okładziną" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Kaszmir</span><small>dom w zabudowie bliźniaczej</small></figcaption></figure>
+      <figure class="karta"><div class="foto"><img src="img/p-home-720.webp" srcset="img/p-home-720.webp 720w, img/p-home-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Home: jadalnia z przeszkleniami na ogród" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Home</span><small>dom za miastem</small></figcaption></figure>
+      <figure class="karta"><div class="foto"><img src="img/p-piaski-720.webp" srcset="img/p-piaski-720.webp 720w, img/p-piaski-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Piaski: salon w odcieniach piasku, lnu i drewna" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Piaski</span><small>mieszkanie</small></figcaption></figure>
+      <figure class="karta"><div class="foto"><img src="img/p-wibracje-720.webp" srcset="img/p-wibracje-720.webp 720w, img/p-wibracje-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Wibracje: salon z kominkiem i niebieskimi sofami" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Wibracje</span><small>dom wolnostojący po remoncie</small></figcaption></figure>
+      <figure class="karta"><div class="foto"><img src="img/p-balans-720.webp" srcset="img/p-balans-720.webp 720w, img/p-balans-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Balans: strefa wypoczynku z lamelami i grą światła" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Balans</span><small>dom ze strefą SPA</small></figcaption></figure>
+      <figure class="karta"><div class="foto"><img src="img/p-marzenie-720.webp" srcset="img/p-marzenie-720.webp 720w, img/p-marzenie-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Marzenie: salon z narożnikiem i widokiem na zieleń" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Marzenie</span><small>dom dla rodziny</small></figcaption></figure>
+      <figure class="karta"><div class="foto"><img src="img/p-blask-720.webp" srcset="img/p-blask-720.webp 720w, img/p-blask-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Blask: salon z miejscem do pracy przy oknie" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Blask</span><small>jasne mieszkanie</small></figcaption></figure>
+      <figure class="karta"><div class="foto"><img src="img/p-biele-720.webp" srcset="img/p-biele-720.webp 720w, img/p-biele-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Biele: biała jadalnia i kuchnia" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Biele</span><small>dom z północną ekspozycją</small></figcaption></figure>
+      <figure class="karta"><div class="foto"><img src="img/p-miejsce-720.webp" srcset="img/p-miejsce-720.webp 720w, img/p-miejsce-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Miejsce: przedpokój z lustrem i zabudową" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Miejsce</span><small>mieszkanie w bloku po remoncie</small></figcaption></figure>
+      <figure class="karta"><div class="foto"><img src="img/p-kolory-720.webp" srcset="img/p-kolory-720.webp 720w, img/p-kolory-1200.webp 1200w" sizes="(max-width: 699px) 82vw, 31vw" width="1200" height="675" alt="Projekt Kolory: salon z jadalnią i kolorowymi krzesłami" loading="lazy" draggable="false"></div><figcaption><span class="nazwa">Kolory</span><small>połączone dwa mieszkania</small></figcaption></figure>
+    </div>
+</section>
+
+<section class="pas" aria-label="Projekt Home">
+  <img src="img/f-home-1600.webp" srcset="img/f-home-1000.webp 1000w, img/f-home-1600.webp 1600w, img/f-home-2400.webp 2400w" sizes="100vw" width="2400" height="1350" alt="Projekt Home: jasna sypialnia z tapetą w trawy i tapicerowanym łóżkiem" loading="lazy">
+  <div class="wrap">
+    <p>Glamour, ale subtelnie. Elegancko, ale praktycznie. Jasno i delikatnie jest wszędzie, a to najlepsze otoczenie dla dobrych emocji.</p>
+    <small>Projekt Home, dom wolnostojący za miastem</small>
+  </div>
+</section>
+
+<section class="sek" id="oferta">
+  <div class="wrap">
+    <h2 class="tytul">Oferta</h2>
+    <p class="lead">Trzy zakresy projektu. Każdy kolejny zawiera wszystko z poprzedniego, więc łatwo wybrać tyle wsparcia, ile Państwo potrzebują.</p>
+    <div class="oferta-siatka">
+      <article class="wariant">
+        <span class="nr">01</span>
+        <h3>Projekt koncepcyjny</h3>
+        <p class="dla">Żeby zobaczyć wnętrze, zanim powstanie</p>
+        <ul>
+          <li>układ funkcjonalny: rzut pomieszczeń z rozmieszczeniem wyposażenia i wymiarami</li>
+          <li>wizualizacje gotowego wnętrza przed realizacją</li>
+        </ul>
+      </article>
+      <article class="wariant wyr">
+        <span class="nr">02</span>
+        <h3>Projekt kompleksowy</h3>
+        <p class="dla">Z dokumentacją dla ekipy wykończeniowej</p>
+        <ul>
+          <li class="plus">wszystko z projektu koncepcyjnego</li>
+          <li>plan punktów świetlnych i elektrycznych</li>
+          <li>przekroje pomieszczeń z wymiarami i opisem</li>
+          <li>lista okładzin i wyposażenia z linkami do producentów i salonów</li>
+          <li>spotkanie i omówienie projektu w miejscu inwestycji</li>
+        </ul>
+      </article>
+      <article class="wariant">
+        <span class="nr">03</span>
+        <h3>Projekt z nadzorem autorskim</h3>
+        <p class="dla">Wsparcie od projektu do ostatniej listwy</p>
+        <ul>
+          <li class="plus">wszystko z projektu kompleksowego</li>
+          <li>nadzór nad realizacją i pracami wykończeniowymi, w kilku opcjach do wyboru</li>
+          <li>spotkania zakupowe i w miejscu inwestycji</li>
+          <li>wsparcie w decyzjach: od projektu, przez zakupy, po realizację</li>
+        </ul>
+      </article>
+    </div>
+    <div class="wykonczenia">
+      <h3>Kompleksowe wykończenia wnętrz</h3>
+      <p>Pełen zakres prac wykończeniowych: instalacje elektryczne i hydrauliczne, malowanie, szpachlowanie, zabudowy sufitowe i ścienne, płytki, schody, drzwi, podłogi i meble na wymiar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sek proces" id="proces">
+  <div class="wrap">
+    <h2 class="tytul">Jak wygląda współpraca</h2>
+    <p class="lead">Od pierwszej rozmowy do wykończonego wnętrza. Na każdym etapie wiedzą Państwo, co dalej.</p>
+    <ol class="kroki">
+      <li><h3>Rozmowa o marzeniach</h3><p>Poznaję Państwa potrzeby, oczekiwania i sposób życia. Oglądam miejsce inwestycji.</p></li>
+      <li><h3>Układ funkcjonalny</h3><p>Rzut pomieszczeń z rozmieszczeniem mebli i wyposażenia, z wymiarami.</p></li>
+      <li><h3>Wizualizacje</h3><p>Widzą Państwo gotowe wnętrze, zanim zacznie się remont. Wtedy najłatwiej o zmiany.</p></li>
+      <li><h3>Dokumentacja</h3><p>Punkty świetlne i elektryczne, przekroje, lista materiałów i wyposażenia z linkami.</p></li>
+      <li><h3>Zakupy i nadzór</h3><p>Wspólne zakupy i kontrola prac wykończeniowych, aż wnętrze będzie takie jak na wizualizacji.</p></li>
+    </ol>
+    <div class="proces-foto">
+      <figure class="foto-z"><div class="foto"><img src="img/p-kolory-720.webp" srcset="img/p-kolory-720.webp 720w, img/p-kolory-1200.webp 1200w" sizes="(max-width: 699px) 100vw, (max-width: 899px) 50vw, 33vw" width="1200" height="675" alt="Projekt Kolory: salon z kuchnią i jadalnią po połączeniu dwóch mieszkań" loading="lazy"></div><figcaption>Kolory: dwa mieszkania połączone w jeden apartament dla rodziny</figcaption></figure>
+      <figure class="foto-z"><div class="foto"><img src="img/p-biele-720.webp" srcset="img/p-biele-720.webp 720w, img/p-biele-1200.webp 1200w" sizes="(max-width: 699px) 100vw, (max-width: 899px) 50vw, 33vw" width="1200" height="675" alt="Projekt Biele: jasna jadalnia i salon w domu z północną ekspozycją" loading="lazy"></div><figcaption>Biele: nowy układ drzwi i okien w domu kupionym w stanie surowym</figcaption></figure>
+      <figure class="foto-z"><div class="foto"><img src="img/p-klif-720.webp" srcset="img/p-klif-720.webp 720w, img/p-klif-1200.webp 1200w" sizes="(max-width: 699px) 100vw, (max-width: 899px) 50vw, 33vw" width="1200" height="675" alt="Projekt Klif: salon z kuchnią pod drewnianą więźbą" loading="lazy"></div><figcaption>Klif: dołożone okna w bocznej ścianie doświetliły salon i kuchnię</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sek" id="opinie">
+  <div class="wrap">
+    <h2 class="tytul">Co mówią klienci</h2>
+    <div class="opinie-siatka">
+      <blockquote class="opinia"><p>Jeżeli chodzi o projektowanie, to Królowa może być tylko jedna. Nie mogę doczekać się wykończenia tego projektu i bardzo polecam współpracę z Panią Renatą.</p><footer>Krzysztof Ć.</footer></blockquote>
+      <blockquote class="opinia"><p>Współpraca z Panią Renatą przebiegła świetnie. Miałyśmy bardzo dobry kontakt, a każdy detal został dopracowany zgodnie z moimi oczekiwaniami.</p><footer>Julia Liszkowska</footer></blockquote>
+      <blockquote class="opinia"><p>Pani Renata wykonała dla nas świetny projekt, który realizujemy. Pełen profesjonalizm i świetny kontakt podczas realizacji zlecenia.</p><footer>Tomasz W.</footer></blockquote>
+      <blockquote class="opinia"><p>Polecam z całego serca. Pani Renata jest bardzo profesjonalna i ma bardzo dużo cierpliwości.</p><footer>Ewelina</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+  <figure class="foto">
+    <img src="img/f-salon-1600.webp" srcset="img/f-salon-1000.webp 1000w, img/f-salon-1600.webp 1600w, img/f-salon-2400.webp 2400w" sizes="(max-width: 899px) 100vw, 50vw" width="2400" height="1350" alt="Projekt Kaszmir: jasny salon z kominkiem w marmurowej okładzinie" loading="lazy">
+  </figure>
+  <div class="kontakt-in">
+    <h2 class="tytul">Porozmawiajmy o marzeniach</h2>
+    <p class="lead">Proszę napisać kilka słów o swoim wnętrzu: dom czy mieszkanie, jaki metraż, na jakim etapie jest budowa lub remont. Odpowiem i zaproponuję zakres projektu.</p>
+    <dl class="dane">
+      <dt>Telefon</dt><dd><a href="tel:+48601710444">601 710 444</a></dd>
+      <dt>E-mail</dt><dd><a href="mailto:amiinterior@amiinterior.pl">amiinterior@amiinterior.pl</a></dd>
+      <dt>Social</dt><dd><a href="https://www.instagram.com/amiinterior_/" rel="noopener">Instagram</a> &nbsp; <a href="https://www.facebook.com/AmiInterior" rel="noopener">Facebook</a></dd>
+    </dl>
+    <form id="formularz" novalidate>
+      <label>Imię<input name="imie" autocomplete="name" required></label>
+      <label>Telefon lub e-mail<input name="kontakt" autocomplete="email" required></label>
+      <label class="cala">Wnętrze<select name="rodzaj"><option>Dom</option><option>Mieszkanie</option><option>Apartament</option><option>Lokal użytkowy</option></select></label>
+      <label class="cala">Wiadomość<textarea name="wiadomosc" placeholder="Np. dom 140 m², stan deweloperski, interesuje mnie projekt kompleksowy"></textarea></label>
+      <label class="cala zgoda"><input type="checkbox" required> Wyrażam zgodę na kontakt w sprawie mojego zapytania. Administratorem danych jest AMI INTERIOR.</label>
+      <button class="btn" type="submit">Wyślij wiadomość <span class="kreska"></span></button>
+      <p class="info" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="stopka">
+  <div class="wrap">
+    <a class="logo" href="#start" aria-label="AMI INTERIOR"><b>AMI</b><i>INTERIOR</i></a>
+    <div class="linki">
+      <a href="#o-mnie">O mnie</a><a href="#realizacje">Realizacje</a><a href="#oferta">Oferta</a><a href="#kontakt">Kontakt</a>
+      <a href="tel:+48601710444">601 710 444</a><a href="mailto:amiinterior@amiinterior.pl">amiinterior@amiinterior.pl</a>
+    </div>
+    <div class="dol">
+      <span>© <span id="rok">2026</span> AMI INTERIOR Projektowanie Wnętrz, Renata Olejniczak</span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=amiinterior.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var ww=0;function vh(){if(innerWidth!==ww){ww=innerWidth;document.documentElement.style.setProperty('--vh',innerHeight/100+'px')}}vh();addEventListener('resize',vh);
+  var top=document.getElementById('top');
+  function s(){top.classList.toggle('stala',window.scrollY>40)}
+  s();window.addEventListener('scroll',s,{passive:true});
+  document.getElementById('rok').textContent=new Date().getFullYear();
+  var panel=document.getElementById('panel'),btn=document.querySelector('.menu-btn');
+  function menu(o){panel.classList.toggle('otwarte',o);panel.setAttribute('aria-hidden',!o);btn.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+  btn.addEventListener('click',function(){menu(true)});
+  panel.querySelector('.zamknij').addEventListener('click',function(){menu(false)});
+  panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+  var t=document.querySelector('.tasma');
+  document.querySelectorAll('.strzalki button').forEach(function(b){b.addEventListener('click',function(){var k=t.querySelector('.karta');t.scrollBy({left:(k.offsetWidth+20)*b.dataset.kier,behavior:'smooth'})})});
+  var x0,s0,ruch=false;
+  t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;x0=e.clientX;s0=t.scrollLeft;ruch=false;t.setPointerCapture(e.pointerId)});
+  t.addEventListener('pointermove',function(e){if(x0==null)return;var d=e.clientX-x0;if(Math.abs(d)>4){ruch=true;t.classList.add('ciagnie')}if(ruch)t.scrollLeft=s0-d});
+  function koniec(){if(x0==null)return;x0=null;if(ruch){var k=t.querySelector('.karta').offsetWidth+20;var c=Math.round(t.scrollLeft/k)*k;t.classList.remove('ciagnie');t.scrollTo({left:c,behavior:'smooth'})}}
+  t.addEventListener('pointerup',koniec);t.addEventListener('pointercancel',koniec);
+  var f=document.getElementById('formularz');
+  f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.info').textContent='To podgląd strony, formularz zacznie wysyłać wiadomości po wdrożeniu.'});
+})();
+</script>
+</body>
+</html>
